@@ -1,5 +1,7 @@
 # Employer Portal (Laravel)
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/laravel-portal/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/laravel-portal)
+
 [![CI](https://github.com/Fhionnghaile/laravel-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Fhionnghaile/laravel-portal/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Fhionnghaile/laravel-portal/badge)](https://scorecard.dev/viewer/?uri=github.com/Fhionnghaile/laravel-portal)
 
 A PHP/Laravel portal where employers request candidate credentials, candidates grant a
